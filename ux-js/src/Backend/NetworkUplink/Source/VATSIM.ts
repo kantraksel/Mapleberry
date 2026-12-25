@@ -31,6 +31,9 @@ class VATSIM {
         if (this.enabled_) {
             this.start();
         }
+
+        // dev
+        setTimeout(() => network.updateState(JSON.parse(localStorage.getItem('vatsim_list')!)));
     }
 
     public start() {

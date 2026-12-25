@@ -106,11 +106,21 @@ export default App;
 
 /*
 TODO:
+- widen airplane hitbox (background color in icon file)
+- autobuild local app
+- visible link to download local app (as first-time notification and link in options)
+- put cache worker to dns
+- selectable data definition source (including cache url replacement)
+- cache defs reset button
+
+- schema-based deserializer (msgpack)
+
 - try to eliminate large, thin holes in UIRs
 - better contrast for net planes and area labels (plane color based on altitude)
 - notifications: transitions in-out, visible timer
 - map options: visible switch state
 
+- always show controllers on list, despite station def loading error
 - expose stationless controllers on map
 - fallback for FIR/UIR without boundary
 - write FIR/UIR/Aiport benchmarks
